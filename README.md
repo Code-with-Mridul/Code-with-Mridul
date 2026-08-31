@@ -5,7 +5,7 @@
 <img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1400/0*enrI7BXUzwJEomlq.gif">
 
 Email Me 👉 ✉️ **mridul01051999@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-Contact With Me : +91-6295721051
+Contact With Me : **+91-6295721051**
 
 - 🔭 **I’m currently working on:** AI Travel Planner
 - 🌱 **I’m currently learning:** Node.js
